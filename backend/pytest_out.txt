@@ -1,0 +1,5 @@
+.......................................................
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! KeyboardInterrupt !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+C:\Users\prana\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py:369: KeyboardInterrupt
+(to show a full traceback on KeyboardInterrupt use --full-trace)
+55 passed in 36.65s
